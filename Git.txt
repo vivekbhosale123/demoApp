@@ -1,0 +1,12 @@
+
+how to push code on github through command promt
+
+  1) create repository on github
+  2) copy url 
+  3) create folder on local machine give name as git inside that folder do cmd
+  4) then do git clone paste here url
+  5) cd click tab button
+  6) whatever files u have to add on git hub copy those file and paste it where readme file is
+  7) git add .
+  8) git commit -m "initial commit"
+  9) git push 
